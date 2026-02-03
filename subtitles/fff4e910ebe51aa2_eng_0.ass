@@ -1,0 +1,309 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.48,0:00:13.56,Default,,0,0,0,,So... remind me again why\Nwe picked this mesa to climb?
+Dialogue: 0,0:00:15.48,0:00:18.20,Default,,0,0,0,,Because once we're up there
+Dialogue: 0,0:00:18.20,0:00:20.64,Default,,0,0,0,,we'll be able to see\Nhalf of Nevada.
+Dialogue: 0,0:00:20.64,0:00:21.96,Default,,0,0,0,,That's it?
+Dialogue: 0,0:00:21.96,0:00:23.52,Default,,0,0,0,,Well, we'll be able to see
+Dialogue: 0,0:00:23.52,0:00:27.52,Default,,0,0,0,,the three towns\Nclose to the mesa too.
+Dialogue: 0,0:00:27.52,0:00:30.32,Default,,0,0,0,,You  are  so\Ndumped when we get down from\Nhere.
+Dialogue: 0,0:00:32.12,0:00:34.20,Default,,0,0,0,,Ah!
+Dialogue: 0,0:00:35.80,0:00:37.80,Default,,0,0,0,,A little help here.
+Dialogue: 0,0:00:37.80,0:00:39.12,Default,,0,0,0,,Billy?
+Dialogue: 0,0:00:39.12,0:00:41.16,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:43.36,0:00:45.08,Default,,0,0,0,,Rule number one\Nof rock climbing.
+Dialogue: 0,0:00:45.08,0:00:46.80,Default,,0,0,0,,You never, ever\Nleave your..
+Dialogue: 0,0:00:47.96,0:00:49.80,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:06.72,0:01:08.60,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:01:13.48,0:01:15.12,Default,,0,0,0,,[screams]
+Dialogue: 0,0:01:16.12,0:01:17.20,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:02:15.72,0:02:17.36,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:02:18.80,0:02:22.04,Default,,0,0,0,,(male #1)\N'This is a priority alert\Nfrom US Space Command.'
+Dialogue: 0,0:02:22.04,0:02:25.04,Default,,0,0,0,,'We are requesting a rapid\Nresponse force deployment'
+Dialogue: 0,0:02:25.04,0:02:26.44,Default,,0,0,0,,'from Dulles\NAir Force Base'
+Dialogue: 0,0:02:26.44,0:02:28.68,Default,,0,0,0,,'to contain and counter'
+Dialogue: 0,0:02:28.68,0:02:30.48,Default,,0,0,0,,'an extra-terrestrial\Nlanding.'
+Dialogue: 0,0:02:30.48,0:02:31.80,Default,,0,0,0,,'This is not a drill.'
+Dialogue: 0,0:02:33.16,0:02:34.52,Default,,0,0,0,,(male #2)\N'First wave, secure perimeter.'
+Dialogue: 0,0:02:34.52,0:02:36.48,Default,,0,0,0,,'Waves two and three, flank.'
+Dialogue: 0,0:02:36.48,0:02:38.12,Default,,0,0,0,,(male #3)\N'Roger that.'
+Dialogue: 0,0:02:38.12,0:02:40.16,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:02:53.76,0:02:55.64,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:03:06.96,0:03:08.44,Default,,0,0,0,,(male #4)\N'Open fire!'
+Dialogue: 0,0:03:10.24,0:03:12.28,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:03:18.20,0:03:19.36,Default,,0,0,0,,[thuds]
+Dialogue: 0,0:03:22.20,0:03:23.64,Default,,0,0,0,,[growling]
+Dialogue: 0,0:03:24.40,0:03:26.36,Default,,0,0,0,,[men grunting]
+Dialogue: 0,0:03:26.36,0:03:27.48,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:03:28.84,0:03:31.60,Default,,0,0,0,,Containment has failed\Nand we are taking heavy losses.
+Dialogue: 0,0:03:31.60,0:03:33.64,Default,,0,0,0,,Requesting emergency support.
+Dialogue: 0,0:03:33.64,0:03:35.76,Default,,0,0,0,,I repeat,\Nwe cannot contain them!
+Dialogue: 0,0:03:35.76,0:03:38.48,Default,,0,0,0,,Sounds like the commander\Ncould use a little reassurance.
+Dialogue: 0,0:03:38.48,0:03:39.72,Default,,0,0,0,,Let's hope\Nwe can give it to him.
+Dialogue: 0,0:03:39.72,0:03:41.04,Default,,0,0,0,,We'll give it to 'em, alright.
+Dialogue: 0,0:03:41.04,0:03:43.32,Default,,0,0,0,,And then some.
+Dialogue: 0,0:03:43.32,0:03:45.24,Default,,0,0,0,,'Strength in numbers\Nand all that.'
+Dialogue: 0,0:03:53.80,0:03:55.40,Default,,0,0,0,,(Batman)\N'It's growing bigger.'
+Dialogue: 0,0:03:55.40,0:03:57.52,Default,,0,0,0,,It's somehow devouring\Neverything around it
+Dialogue: 0,0:03:57.52,0:03:58.76,Default,,0,0,0,,and converting it into mass.
+Dialogue: 0,0:03:58.76,0:04:01.52,Default,,0,0,0,,- 'Those spider-like\Nthings?' - The same.
+Dialogue: 0,0:04:01.52,0:04:02.84,Default,,0,0,0,,And once they're done\Nwith the debris
+Dialogue: 0,0:04:02.84,0:04:04.36,Default,,0,0,0,,from the army's attempt\Nto beat them back
+Dialogue: 0,0:04:04.36,0:04:06.44,Default,,0,0,0,,'they're going to spread\Nout to those three towns.'
+Dialogue: 0,0:04:06.44,0:04:08.04,Default,,0,0,0,,'Diana, I have the\Ncommunications feed'
+Dialogue: 0,0:04:08.04,0:04:10.48,Default,,0,0,0,,'from the general on the\Nground. Patching it through.'
+Dialogue: 0,0:04:10.48,0:04:12.44,Default,,0,0,0,,This is Wonder Woman.\NGo ahead, general.
+Dialogue: 0,0:04:12.44,0:04:14.72,Default,,0,0,0,,This is General Eiling, USAM.
+Dialogue: 0,0:04:14.72,0:04:15.92,Default,,0,0,0,,We're in the process\Nof evacuating
+Dialogue: 0,0:04:15.92,0:04:17.92,Default,,0,0,0,,the three towns\Nin the immediate vicinity.
+Dialogue: 0,0:04:17.92,0:04:19.92,Default,,0,0,0,,We need those... things\Nlocked down.
+Dialogue: 0,0:04:19.92,0:04:21.96,Default,,0,0,0,,Then the first task\Nis containment.
+Dialogue: 0,0:04:21.96,0:04:23.88,Default,,0,0,0,,I've got something onboard\Nthat may buy us
+Dialogue: 0,0:04:23.88,0:04:24.80,Default,,0,0,0,,a little more time.
+Dialogue: 0,0:04:41.28,0:04:44.04,Default,,0,0,0,,- Batman, what was that?\N- Fermionic gas.
+Dialogue: 0,0:04:44.04,0:04:46.60,Default,,0,0,0,,Cools to within a few\Ndegrees of absolute zero.
+Dialogue: 0,0:04:46.60,0:04:49.08,Default,,0,0,0,,Why would you have\Nsomething like that onboard?
+Dialogue: 0,0:04:49.08,0:04:50.92,Default,,0,0,0,,'I needed to freeze\Nthe Gotham river once.'
+Dialogue: 0,0:04:50.92,0:04:51.88,Default,,0,0,0,,'Long story.'
+Dialogue: 0,0:04:58.00,0:04:59.84,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:05:01.00,0:05:02.36,Default,,0,0,0,,Move in!
+Dialogue: 0,0:05:14.88,0:05:16.00,Default,,0,0,0,,[neighs]
+Dialogue: 0,0:05:27.76,0:05:30.16,Default,,0,0,0,,Good job.\NSurround them and close in.
+Dialogue: 0,0:05:30.16,0:05:31.68,Default,,0,0,0,,Hold on a second.
+Dialogue: 0,0:05:38.00,0:05:38.88,Default,,0,0,0,,They're right under us!
+Dialogue: 0,0:05:51.64,0:05:53.08,Default,,0,0,0,,Wonder Woman, can you hear me?
+Dialogue: 0,0:05:53.08,0:05:55.92,Default,,0,0,0,,I'm in the town of\NGoldhanger, two clicks from you.
+Dialogue: 0,0:05:55.92,0:05:57.64,Default,,0,0,0,,And we're not gonna get\Neveryone out in time.
+Dialogue: 0,0:05:57.64,0:05:59.12,Default,,0,0,0,,(J'onn)\N'You won't have to, general.'
+Dialogue: 0,0:05:59.12,0:06:01.76,Default,,0,0,0,,The watchtower is now in\Nstationary orbit over the site.
+Dialogue: 0,0:06:01.76,0:06:04.36,Default,,0,0,0,,I'm clearing the binary\Nfusion generator for firing.
+Dialogue: 0,0:06:04.36,0:06:05.40,Default,,0,0,0,,The what?
+Dialogue: 0,0:06:05.40,0:06:06.72,Default,,0,0,0,,It converts our space station's
+Dialogue: 0,0:06:06.72,0:06:09.20,Default,,0,0,0,,entire power output\Ninto a single shot.
+Dialogue: 0,0:06:09.20,0:06:10.36,Default,,0,0,0,,It's a gun with the punch
+Dialogue: 0,0:06:10.36,0:06:11.84,Default,,0,0,0,,of a small\Nnuclear weapon, general.
+Dialogue: 0,0:06:11.84,0:06:14.68,Default,,0,0,0,,- You're not serious.\N- We're  very  serious.
+Dialogue: 0,0:06:14.68,0:06:16.40,Default,,0,0,0,,Now pull your men back.
+Dialogue: 0,0:06:16.40,0:06:17.64,Default,,0,0,0,,We can't hit the aliens directly
+Dialogue: 0,0:06:17.64,0:06:18.96,Default,,0,0,0,,because it could\Nscatter them for miles.
+Dialogue: 0,0:06:18.96,0:06:21.56,Default,,0,0,0,,So we're going to be\Nburning a trench around them.
+Dialogue: 0,0:06:23.16,0:06:25.00,Default,,0,0,0,,Fall back! Go!
+Dialogue: 0,0:06:37.84,0:06:39.72,Default,,0,0,0,,[alarm blaring]
+Dialogue: 0,0:06:43.92,0:06:45.80,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:06:47.60,0:06:49.64,Default,,0,0,0,,[alarm blaring]
+Dialogue: 0,0:07:29.76,0:07:31.88,Default,,0,0,0,,An hour until we find out\Nif it worked.
+Dialogue: 0,0:07:34.32,0:07:36.60,Default,,0,0,0,,That should buy them some time\Nto get the townspeople out.
+Dialogue: 0,0:07:36.60,0:07:38.68,Default,,0,0,0,,Now I want to learn\Nabout these things.
+Dialogue: 0,0:07:38.68,0:07:40.76,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:07:52.20,0:07:55.04,Default,,0,0,0,,(Superman)\N'I think the main space craft\Nis replicating them.'
+Dialogue: 0,0:07:55.04,0:07:57.28,Default,,0,0,0,,'There's some kind of molecular\Nmachine inside each of them.'
+Dialogue: 0,0:07:57.28,0:08:00.04,Default,,0,0,0,,'A sort of dark heart\Nbuilding around itself.'
+Dialogue: 0,0:08:03.92,0:08:05.72,Default,,0,0,0,,We need Ray Palmer in Boston.
+Dialogue: 0,0:08:05.72,0:08:07.44,Default,,0,0,0,,Superman,\Nyou'll get there fastest.
+Dialogue: 0,0:08:07.44,0:08:09.36,Default,,0,0,0,,Agreed. Be right back.
+Dialogue: 0,0:08:09.36,0:08:10.80,Default,,0,0,0,,Hold the line.
+Dialogue: 0,0:08:13.24,0:08:15.68,Default,,0,0,0,,(Katie)\N'Professor Palmer,\Nwe've lost you off the scanner.'
+Dialogue: 0,0:08:16.56,0:08:17.72,Default,,0,0,0,,'Professor?'
+Dialogue: 0,0:08:23.76,0:08:26.40,Default,,0,0,0,,Reconfigure for the\Natometer limit, Katie.
+Dialogue: 0,0:08:26.40,0:08:28.52,Default,,0,0,0,,I know he's down here somewhere.
+Dialogue: 0,0:08:28.52,0:08:30.16,Default,,0,0,0,,Could be pretty small by now.
+Dialogue: 0,0:08:30.16,0:08:31.64,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:08:34.72,0:08:36.56,Default,,0,0,0,,And he just found me.
+Dialogue: 0,0:08:36.56,0:08:38.80,Default,,0,0,0,,He's bigger than\Nmy car now, Katie.
+Dialogue: 0,0:08:38.80,0:08:40.20,Default,,0,0,0,,Personally, I blame you.
+Dialogue: 0,0:08:40.20,0:08:42.72,Default,,0,0,0,,(Katie)\N'How can it possibly\Nbe my fault?'
+Dialogue: 0,0:08:42.72,0:08:44.52,Default,,0,0,0,,Because otherwise\Nit would be my fault.
+Dialogue: 0,0:08:44.52,0:08:46.40,Default,,0,0,0,,That can't be right.\NI'm a professor.
+Dialogue: 0,0:08:46.40,0:08:48.28,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:08:49.36,0:08:51.32,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:08:51.32,0:08:53.16,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:08:55.40,0:08:57.96,Default,,0,0,0,,I have the core control,\Nand I can see the problem.
+Dialogue: 0,0:08:57.96,0:08:59.80,Default,,0,0,0,,The chemical wash\Nmade a bad nanochip.
+Dialogue: 0,0:08:59.80,0:09:01.64,Default,,0,0,0,,I can shut him down by..
+Dialogue: 0,0:09:05.76,0:09:08.08,Default,,0,0,0,,Okay, I'm just gonna be direct.
+Dialogue: 0,0:09:15.88,0:09:18.96,Default,,0,0,0,,(Katie)\N'Professor Palmer?\NProfessor? Ray!'
+Dialogue: 0,0:09:18.96,0:09:21.56,Default,,0,0,0,,I'm going to lay here\Nfor a while, Katie.
+Dialogue: 0,0:09:21.56,0:09:23.56,Default,,0,0,0,,I'm old now, and I get tired.
+Dialogue: 0,0:09:23.56,0:09:26.76,Default,,0,0,0,,'You have,\Nuh... company, professor.'
+Dialogue: 0,0:09:26.76,0:09:29.36,Default,,0,0,0,,'Serious company.'
+Dialogue: 0,0:09:29.36,0:09:30.88,Default,,0,0,0,,I'm coming up. Stand by.
+Dialogue: 0,0:09:43.76,0:09:46.76,Default,,0,0,0,,Hello, Superman.\NWhat brings you to Boston?
+Dialogue: 0,0:09:46.76,0:09:49.56,Default,,0,0,0,,Omega level situation.
+Dialogue: 0,0:09:49.56,0:09:50.88,Default,,0,0,0,,Katie, please inform\Nthe front office
+Dialogue: 0,0:09:50.88,0:09:53.32,Default,,0,0,0,,that I'm gonna be, uh,\Nout for a while.
+Dialogue: 0,0:09:55.52,0:09:57.40,Default,,0,0,0,,(Ray)\N'Fifty years ago\NDr. John Von Neumann'
+Dialogue: 0,0:09:57.40,0:09:59.20,Default,,0,0,0,,'imagined\Nthat self-replicating robots'
+Dialogue: 0,0:09:59.20,0:10:01.00,Default,,0,0,0,,'would be how we'd explore\Nthe universe.'
+Dialogue: 0,0:10:01.00,0:10:02.80,Default,,0,0,0,,'Send one robot out, order\Nit to build another ten'
+Dialogue: 0,0:10:02.80,0:10:04.04,Default,,0,0,0,,'wherever it lands.'
+Dialogue: 0,0:10:04.04,0:10:06.32,Default,,0,0,0,,'Another ten are sent out\Nin all directions.'
+Dialogue: 0,0:10:06.32,0:10:08.44,Default,,0,0,0,,I think we have one of\Nthose in Nevada, Ray.
+Dialogue: 0,0:10:08.44,0:10:12.04,Default,,0,0,0,,Then we're looking at the\Nbig nightmare of nanotechnology.
+Dialogue: 0,0:10:12.04,0:10:13.80,Default,,0,0,0,,A machine that can build\Nclones of itself
+Dialogue: 0,0:10:13.80,0:10:16.08,Default,,0,0,0,,out of atoms ofanything.
+Dialogue: 0,0:10:16.08,0:10:17.36,Default,,0,0,0,,What would stop them\Nfrom building
+Dialogue: 0,0:10:17.36,0:10:18.84,Default,,0,0,0,,until everything is gone?
+Dialogue: 0,0:10:18.84,0:10:21.28,Default,,0,0,0,,(Batman)\N'Got an ETA yet? We need you.'
+Dialogue: 0,0:10:21.28,0:10:22.08,Default,,0,0,0,,Soon.
+Dialogue: 0,0:10:22.08,0:10:23.64,Default,,0,0,0,,How's the trench holding up?
+Dialogue: 0,0:10:23.64,0:10:25.08,Default,,0,0,0,,What trench?
+Dialogue: 0,0:10:26.60,0:10:28.68,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:10:35.28,0:10:36.32,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:10:40.76,0:10:42.24,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:11:08.08,0:11:10.00,Default,,0,0,0,,The was the last\Nof my useful armaments.
+Dialogue: 0,0:11:10.00,0:11:11.40,Default,,0,0,0,,I can't do anymore.
+Dialogue: 0,0:11:39.68,0:11:41.04,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:11:45.56,0:11:48.48,Default,,0,0,0,,Batman to all points.\NI could use some air support.
+Dialogue: 0,0:11:48.48,0:11:50.92,Default,,0,0,0,,Since I can't fly... at all.
+Dialogue: 0,0:11:52.48,0:11:54.12,Default,,0,0,0,,Now would be good.
+Dialogue: 0,0:11:55.80,0:11:57.76,Default,,0,0,0,,The spiders are forcing us back.
+Dialogue: 0,0:11:57.76,0:11:59.08,Default,,0,0,0,,And the mother ship\Nis releasing mechanical
+Dialogue: 0,0:11:59.08,0:12:02.24,Default,,0,0,0,,attack tigers to protect\Nthem. Where's the Atom?
+Dialogue: 0,0:12:02.24,0:12:04.92,Default,,0,0,0,,Getting sweaty in here.\NIs that Batman?
+Dialogue: 0,0:12:04.92,0:12:07.36,Default,,0,0,0,,Find Wonder Woman\Nand get us down.
+Dialogue: 0,0:12:12.44,0:12:13.36,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:15.48,0:12:16.84,Default,,0,0,0,,This is a losing battle.
+Dialogue: 0,0:12:16.84,0:12:19.40,Default,,0,0,0,,We destroy one, the main\Nvessel breeds three more.
+Dialogue: 0,0:12:21.84,0:12:24.44,Default,,0,0,0,,Welcome to our nightmare.\NCan you help?
+Dialogue: 0,0:12:24.44,0:12:26.80,Default,,0,0,0,,Look at those. It's amazing.
+Dialogue: 0,0:12:30.24,0:12:32.12,Default,,0,0,0,,Ray, tell them what you told me.
+Dialogue: 0,0:12:32.12,0:12:34.72,Default,,0,0,0,,These things build\Ncopies of themselves
+Dialogue: 0,0:12:34.72,0:12:36.60,Default,,0,0,0,,using whatever material\Nis around
+Dialogue: 0,0:12:36.60,0:12:39.92,Default,,0,0,0,,and they'll only stop\Nwhen everything is gone.
+Dialogue: 0,0:12:39.92,0:12:42.16,Default,,0,0,0,,So this isn't just about\Nthese three towns?
+Dialogue: 0,0:12:42.16,0:12:43.12,Default,,0,0,0,,No.
+Dialogue: 0,0:12:43.12,0:12:44.84,Default,,0,0,0,,They'll go coast to coast
+Dialogue: 0,0:12:44.84,0:12:46.28,Default,,0,0,0,,and then across the seabed.
+Dialogue: 0,0:12:46.28,0:12:49.64,Default,,0,0,0,,They'll use rock, metal,\Nplastic, plant life.
+Dialogue: 0,0:12:49.64,0:12:51.24,Default,,0,0,0,,- People.\N- Yes.
+Dialogue: 0,0:12:51.24,0:12:53.92,Default,,0,0,0,,And destroying the\Nreplicated machines isn't\Nenough.
+Dialogue: 0,0:12:53.92,0:12:56.52,Default,,0,0,0,,You have to get to\Nthe system's core control.
+Dialogue: 0,0:12:56.52,0:12:58.00,Default,,0,0,0,,If we destroy the mother ship.
+Dialogue: 0,0:12:58.00,0:13:00.04,Default,,0,0,0,,You have to understand,\Nmaking metal out of rock
+Dialogue: 0,0:13:00.04,0:13:02.08,Default,,0,0,0,,is a microscopic process.
+Dialogue: 0,0:13:02.08,0:13:05.32,Default,,0,0,0,,The core control is issuing\Ninstructions at an atomic scale.
+Dialogue: 0,0:13:05.32,0:13:06.88,Default,,0,0,0,,You can't just smash up\Na machine
+Dialogue: 0,0:13:06.88,0:13:08.52,Default,,0,0,0,,the size of an infection.
+Dialogue: 0,0:13:08.52,0:13:09.64,Default,,0,0,0,,Leave a crumb of it intact
+Dialogue: 0,0:13:09.64,0:13:11.20,Default,,0,0,0,,and it'll start all over again.
+Dialogue: 0,0:13:11.20,0:13:12.52,Default,,0,0,0,,You have to get me\Nto the main ship.
+Dialogue: 0,0:13:12.52,0:13:14.96,Default,,0,0,0,,I have to go inside that\Nthing and reprogram it.
+Dialogue: 0,0:13:14.96,0:13:16.44,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:13:27.16,0:13:30.12,Default,,0,0,0,,All points, this is\NBatman. We have a new plan.
+Dialogue: 0,0:13:30.12,0:13:32.44,Default,,0,0,0,,We have to get the Atom\Nto the main vessel.
+Dialogue: 0,0:13:32.44,0:13:34.68,Default,,0,0,0,,Superman puts him\Nand Wonder Woman there.
+Dialogue: 0,0:13:34.68,0:13:36.12,Default,,0,0,0,,Half of us back her up.
+Dialogue: 0,0:13:36.12,0:13:38.92,Default,,0,0,0,,Everyone else,\Nwe draw a line here.
+Dialogue: 0,0:13:38.92,0:13:42.40,Default,,0,0,0,,No one is going to die\Nbecause of us. Go.
+Dialogue: 0,0:13:42.40,0:13:44.92,Default,,0,0,0,,- Ready?\N- Just don't squeeze.
+Dialogue: 0,0:13:46.96,0:13:48.80,Default,,0,0,0,,Let's go to work.
+Dialogue: 0,0:13:52.96,0:13:55.00,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:56.16,0:13:58.20,Default,,0,0,0,,We need more cover.
+Dialogue: 0,0:13:58.20,0:13:59.48,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:13:59.48,0:14:00.48,Default,,0,0,0,,Supergirl, Green Lantern
+Dialogue: 0,0:14:00.48,0:14:02.20,Default,,0,0,0,,more air support\Nfor Wonder Woman.
+Dialogue: 0,0:14:16.56,0:14:18.44,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:19.84,0:14:21.04,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:24.36,0:14:26.24,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:14:28.32,0:14:29.92,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:29.92,0:14:31.60,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:14:31.60,0:14:33.04,Default,,0,0,0,,[neighing]
+Dialogue: 0,0:14:35.64,0:14:37.52,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:37.52,0:14:39.40,Default,,0,0,0,,[gunshot]
+Dialogue: 0,0:14:39.96,0:14:42.00,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:03.24,0:15:05.28,Default,,0,0,0,,I need both hands,\NProfessor Palmer.
+Dialogue: 0,0:15:12.28,0:15:13.64,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:13.64,0:15:15.52,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:18.28,0:15:20.12,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:23.12,0:15:24.44,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:29.92,0:15:31.00,Default,,0,0,0,,Go!
+Dialogue: 0,0:15:38.40,0:15:39.92,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:15:47.04,0:15:48.28,Default,,0,0,0,,I'm in.
+Dialogue: 0,0:15:52.92,0:15:54.08,Default,,0,0,0,,[screeching]
+Dialogue: 0,0:16:11.96,0:16:13.32,Default,,0,0,0,,Palmer to Batman.
+Dialogue: 0,0:16:13.32,0:16:16.24,Default,,0,0,0,,I think I'm almost there.\NStand by.
+Dialogue: 0,0:16:16.24,0:16:18.64,Default,,0,0,0,,- Wow.\N- 'What's your status?'
+Dialogue: 0,0:16:19.84,0:16:21.28,Default,,0,0,0,,This is incredible.
+Dialogue: 0,0:16:21.28,0:16:22.68,Default,,0,0,0,,Every atom of it is filled
+Dialogue: 0,0:16:22.68,0:16:24.48,Default,,0,0,0,,with a book's worth\Nof information.
+Dialogue: 0,0:16:24.48,0:16:27.76,Default,,0,0,0,,- It's beautifully simple. It...\N- 'Save it for the autopsy.'
+Dialogue: 0,0:16:27.76,0:16:29.52,Default,,0,0,0,,I think I can access it.
+Dialogue: 0,0:16:34.12,0:16:35.36,Default,,0,0,0,,I knew it.
+Dialogue: 0,0:16:35.36,0:16:37.04,Default,,0,0,0,,'It carries its own history.'
+Dialogue: 0,0:16:37.04,0:16:39.36,Default,,0,0,0,,It copies it\Ninto each replicant.
+Dialogue: 0,0:16:39.36,0:16:42.00,Default,,0,0,0,,Batman, can you hear me?\NIt's a war machine.
+Dialogue: 0,0:16:42.00,0:16:44.20,Default,,0,0,0,,'What was your first clue?'
+Dialogue: 0,0:16:44.20,0:16:45.60,Default,,0,0,0,,(Ray)\N'Two planets at war.'
+Dialogue: 0,0:16:45.60,0:16:47.84,Default,,0,0,0,,It's builders launched it\Nat a whole other planet
+Dialogue: 0,0:16:47.84,0:16:49.68,Default,,0,0,0,,'like a cruise missile.'
+Dialogue: 0,0:16:50.76,0:16:51.76,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:16:51.76,0:16:55.08,Default,,0,0,0,,'It ate an entire planet.'
+Dialogue: 0,0:16:55.08,0:16:57.48,Default,,0,0,0,,'And it followed\Nits programming.'
+Dialogue: 0,0:16:57.48,0:17:00.72,Default,,0,0,0,,'Reproduce, go to the next\Noccupied planet, reproduce.'
+Dialogue: 0,0:17:00.72,0:17:03.12,Default,,0,0,0,,Maybe this war\Nwas fought across the galaxy.
+Dialogue: 0,0:17:03.12,0:17:04.88,Default,,0,0,0,,But it doesn't know\Nthe war is over.
+Dialogue: 0,0:17:04.88,0:17:07.12,Default,,0,0,0,,If I'm reading the symbols\Nright, the original device
+Dialogue: 0,0:17:07.12,0:17:09.56,Default,,0,0,0,,was constructed\Nmore than 50,000 years ago.
+Dialogue: 0,0:17:12.80,0:17:14.68,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:15.96,0:17:17.20,Default,,0,0,0,,[screams]
+Dialogue: 0,0:17:17.20,0:17:20.16,Default,,0,0,0,,Ray? Ray! Aah!
+Dialogue: 0,0:17:20.16,0:17:22.40,Default,,0,0,0,,Batman, I've lost contact.\NAre you there?
+Dialogue: 0,0:17:31.36,0:17:33.76,Default,,0,0,0,,Come on, come on!\NIt's here somewhere. I know it.
+Dialogue: 0,0:17:41.20,0:17:43.24,Default,,0,0,0,,Yes! The core control.
+Dialogue: 0,0:17:45.68,0:17:47.56,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:17:48.68,0:17:51.28,Default,,0,0,0,,It won't break.\NI have no tools. Think.
+Dialogue: 0,0:17:52.16,0:17:54.76,Default,,0,0,0,,No tools... except this one.
+Dialogue: 0,0:17:54.76,0:17:57.76,Default,,0,0,0,,Controlling my size\Nand weight. Be direct.
+Dialogue: 0,0:18:02.28,0:18:04.32,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:13.60,0:18:14.56,Default,,0,0,0,,[groans]
+Dialogue: 0,0:18:23.08,0:18:24.80,Default,,0,0,0,,(Batman)\N'Atom, we're about out of time.'
+Dialogue: 0,0:18:24.80,0:18:27.32,Default,,0,0,0,,- 'What's happening in\Nthere?' - It didn't break.
+Dialogue: 0,0:18:27.32,0:18:29.04,Default,,0,0,0,,I couldn't break\Nthe heart. It...
+Dialogue: 0,0:18:29.04,0:18:30.44,Default,,0,0,0,,'It what?'
+Dialogue: 0,0:18:30.44,0:18:31.60,Default,,0,0,0,,I couldn't break the heart.
+Dialogue: 0,0:18:31.60,0:18:33.76,Default,,0,0,0,,But I bet I can\Ngive it a heart attack.
+Dialogue: 0,0:18:33.76,0:18:36.48,Default,,0,0,0,,These arteries are feeding\Nliquefied matter into the heart.
+Dialogue: 0,0:18:36.48,0:18:38.48,Default,,0,0,0,,If I can interrupt that flow
+Dialogue: 0,0:18:38.48,0:18:41.32,Default,,0,0,0,,starve it of matter,\Nbuild up some pressure.
+Dialogue: 0,0:18:41.32,0:18:42.76,Default,,0,0,0,,[gunfire]
+Dialogue: 0,0:18:48.24,0:18:49.56,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:52.60,0:18:54.24,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:18:54.24,0:18:56.28,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:00.08,0:19:01.48,Default,,0,0,0,,Come on!
+Dialogue: 0,0:19:04.64,0:19:05.80,Default,,0,0,0,,Come on!
+Dialogue: 0,0:19:13.76,0:19:15.64,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:19:16.32,0:19:18.40,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:49.72,0:19:52.28,Default,,0,0,0,,Ray? Can you hear me? Come in.
+Dialogue: 0,0:20:04.72,0:20:06.60,Default,,0,0,0,,There. Is that..
+Dialogue: 0,0:20:15.40,0:20:17.48,Default,,0,0,0,,That... was disgusting.
+Dialogue: 0,0:20:29.72,0:20:32.20,Default,,0,0,0,,I don't suppose you need\Nany help destroying that.
+Dialogue: 0,0:20:32.20,0:20:35.36,Default,,0,0,0,,Wouldn't want that technology\Nfalling into the wrong hands.
+Dialogue: 0,0:20:35.36,0:20:36.96,Default,,0,0,0,,We can learn a lot from it.
+Dialogue: 0,0:20:36.96,0:20:39.56,Default,,0,0,0,,It almost beat\Nthe Justice League, after all.
+Dialogue: 0,0:20:39.56,0:20:41.48,Default,,0,0,0,,Why would you need\Nsomething to do that, general?
+Dialogue: 0,0:20:41.48,0:20:42.84,Default,,0,0,0,,Oh, I don't know.
+Dialogue: 0,0:20:42.84,0:20:44.80,Default,,0,0,0,,Maybe because it turns out\Nthe Justice League
+Dialogue: 0,0:20:44.80,0:20:46.56,Default,,0,0,0,,has had a secret\Nspace-based weapon
+Dialogue: 0,0:20:46.56,0:20:48.40,Default,,0,0,0,,of mass destruction all along.
+Dialogue: 0,0:20:48.40,0:20:50.96,Default,,0,0,0,,And we're gonna be talking\Nabout that someday.
+Dialogue: 0,0:20:50.96,0:20:52.56,Default,,0,0,0,,Believe me.
+Dialogue: 0,0:20:52.56,0:20:54.00,Default,,0,0,0,,Ma'am.
+Dialogue: 0,0:20:54.00,0:20:55.84,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:21:02.36,0:21:04.04,Default,,0,0,0,,Amazing.
+Dialogue: 0,0:21:04.04,0:21:06.04,Default,,0,0,0,,Show him a weapon\Nthat destroyed its creators
+Dialogue: 0,0:21:06.04,0:21:07.56,Default,,0,0,0,,and every other thing it saw
+Dialogue: 0,0:21:07.56,0:21:08.84,Default,,0,0,0,,and he wants to play with it.
+Dialogue: 0,0:21:08.84,0:21:11.12,Default,,0,0,0,,What's to stop history\Nfrom repeating itself
+Dialogue: 0,0:21:11.12,0:21:13.28,Default,,0,0,0,,right here on Earth?
+Dialogue: 0,0:21:13.28,0:21:14.56,Default,,0,0,0,,We are.
